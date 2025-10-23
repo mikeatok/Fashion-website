@@ -1,0 +1,124 @@
+﻿
+@page "/fashion"
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+</head>
+<section class="heroimg">
+	<img src="images/fashion.jpg" alt="fashionimg" />
+	<h3>Latest styles in modern fashion</h3>
+	<h4>Discover how global influences are shaping the new face of modern fashion</h4>
+</section>
+<div class="grid">
+	<div class="istbutton">
+		<button>80%</button>
+	</div>
+	<div class="secondbutton"><button>20%</button></div>
+</div>
+<h5>
+	Modern fashion continues to evolve as creativity meets culture. Today, around 80% of emerging trends draw inspiration from global street wear,digital aesthetics, and sustainable design. while the remaining 20% stays rooted in timeless classics and traditional wear. This blend of innovation and heritage reflects how fashion adapts to changing lifestyles while keeping its cultural essence alive.
+</h5>
+
+
+<style>
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+
+	html {
+		margin: 0;
+		padding: 0;
+		height: 100%;
+		width: 100%;
+	}
+
+	body {
+		margin: 0;
+		padding: 0;
+		height: 100%;
+		width: 100%;
+	}
+	.heroimg img{
+		width: 100%;
+		height: 18.875rem;
+		flex-shrink: 0;
+		border-radius: 15px;
+background: no-repeat;
+	}
+	h3{
+		width: 100%;
+		height: 5rem;
+		flex-shrink: 0;
+		border-radius: 5px;
+		background-color:#C6D8E8;
+		color: #000;
+		font-family: Inter;
+		font-size: 24px;
+		font-style: normal;
+		font-weight: 700;
+		line-height: normal;
+		align-content:center;
+		text-align:center;
+		margin-bottom:1px;
+	}
+	h4{
+		width: 100%;
+		height: 5.813rem;
+		flex-shrink: 0;
+		border-radius: 5px;
+		background-color: #C6D8E8;
+		color: #000;
+		font-family: Inter;
+		font-size: 15px;
+		font-style: normal;
+		font-weight: 500;
+		line-height: normal;
+		align-content: center;
+		text-align: center;
+	}
+	.grid{
+		display: grid;
+		grid-template-columns: 1fr, 1fr;
+		width: 100%;
+		gap:50%;
+	
+	}
+
+	button {
+		width: 6.25rem;
+		height: 4.375rem;
+		flex-shrink: 0;
+		border-radius: 10px;
+		background-color:#32CD32;
+		color: #000;
+		font-family: Inter;
+		font-size: 20px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: normal;
+		margin-bottom:15px;
+
+	}
+	.istbutton{grid-column:1;}
+	.secondbutton{grid-column:2;}
+	h5{
+		width: 100%;
+		height: 12rem;
+		flex-shrink: 0;
+		border-radius: 15px;
+		background-color:#C6D8E8;
+		color: #000;
+		font-family: Inter;
+		font-size: 16px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: normal;
+		align-content: center;
+		text-align: center;
+	}
+</style>
+
+@code {
+
+}

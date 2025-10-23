@@ -1,0 +1,222 @@
+﻿@page "/"
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+</head>
+<div class="container">
+<section class="hero">
+	<img src="images/hero.jpg" alt="Heroimg" class="heroimg" />
+	<h3>Identity through fashion</h3>
+</section>
+<h4>How it works</h4>
+<div class="grid">
+<section class=istgrid>
+	<h5>
+		Browse fashion across cultures
+	</h5>
+	<br />
+	<h6>
+		Find inspiration in cultural fashion that tells a story
+	</h6>
+			<div class="discover"><img src="images/discover.jpg" alt="discover" /></div>
+</section>
+	<section class="secondgrid">
+		<h5>
+			Take part in surveys
+		</h5>
+			<br />
+		<h6>
+			Tell us what you love ,your voice drives the trends
+		</h6>
+			<div class="statistics"><img src="images/learn.jpg" alt="discover" /></div>
+	</section>
+	</div>
+	<div class="buttongrid">
+		<div class="discoverbutton">
+			<button onclick="window.location.href=fashion.html">Discover</button>
+		</div>
+		<div class="learnbutton">
+			<button onclick="window.location.href=Culture.html">Learn</button>
+		</div>
+	</div>
+</div>
+<style>
+	*{margin:0;
+	padding:0;
+	box-sizing:border-box;}
+	
+	.container{max-width:100%;
+	}
+	.hero{
+		width:100%;
+		display:inline;
+		
+	}
+	.heroimg{
+		width: 100%;
+		height: 15rem;
+		flex-shrink: 0;
+		border-radius: 15px;
+        background: url(images/hero.jpg>) lightgray 50% / no-repeat;
+
+		
+
+	}
+	h3{
+		background-color: #C6D8E8;
+		width: 100%;
+		margin-left: -0.2rem;
+		margin-right: 0.4rem;
+		border-radius: 15px;
+		justify-content: center;
+		height:59px;
+		flex-shrink:0;
+		text-align:center;
+		align-content:center;
+		color: #000;
+		font-family: Inter;
+		font-size: 24px;
+		font-style: normal;
+		font-weight: 700;
+		line-height: normal;
+		margin-bottom:5px;
+			
+	}
+
+  html {
+		margin: 0;
+		padding: 0;
+		height: 100%;
+		width: 100%;
+	}
+
+	body {
+		margin: 0;
+		padding: 0;
+		height: 100%;
+		width: 100%;
+	}
+	h4{
+		width: 100%;
+		height: 59px;
+		flex-shrink: 0;
+		border-radius: 15px;
+		background: #F9F9F9;
+		color: #000;
+		font-family: Inter;
+		font-size: 20px;
+		font-style: normal;
+		font-weight: 500;
+		line-height: normal;
+		text-align: center;
+		align-content: center;
+	}
+	.grid{
+		display:grid;
+		grid-template-columns:1fr, 1fr;
+		width:100%;
+		gap: 1.75rem;
+	
+		
+	}
+	.buttongrid{
+		display: grid;
+		grid-template-columns: 1fr, 1fr;
+		width: 100%;
+		gap: 4.813rem;
+	}
+	button{
+		width: 9.375rem;
+		height: 3.125rem;
+		flex-shrink: 0;
+		border-radius: 10px;
+		background-color:#32CD32;
+		color: #000;
+		font-family: Inter;
+		font-size: 20px;
+		font-style: normal;
+		font-weight: 500;
+		line-height: normal;
+		margin-top: 1.625rem;
+		
+
+	}
+
+	.discoverbutton {
+		grid-column: 1;
+	}
+	.learnbutton{grid-column:2;
+	}
+	
+
+
+	h5{
+		width: 100%;
+		height: 52px;
+		flex-shrink: 0;
+		border-radius: 5px;
+		background-color:#C6D8E8;
+		color: #000;
+		font-family: Inter;
+		font-size: 15px;
+		font-style: normal;
+		font-weight: 500;
+		line-height: normal;
+		text-align: center;
+		align-content: center;
+		
+
+	}
+ h6{
+		width: 100%;
+		height: 52px;
+		flex-shrink: 0;
+		background-color: #C6D8E8;
+		color: #000;
+		font-family: Inter;
+		font-size: 13px;
+		font-style: normal;
+		font-weight: 500;
+		line-height: normal;
+		text-align: center;
+		align-content: center;
+		margin-top: -1.8rem
+	}
+
+	.istgrid {
+		grid-column: 1;
+		display: block;
+	}
+
+	.secondgrid {
+		grid-column: 2;
+		display: block;
+		
+		
+	}
+
+	.discover
+	.statistics{
+		
+		width: 48%;
+		height: auto;
+		object-fit: cover;
+	}
+	.discover img
+	.statistics img{
+		flex: 1;
+		height: auto;
+		max-width: 48%; 
+		object-fit: cover;
+		border-radius: 10px;
+		flex-wrap: wrap;
+	}
+
+
+	img {
+		max-width: 100%;
+		height: auto;
+		
+	}
+	
+	
+</style>
