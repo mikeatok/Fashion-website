@@ -1,5 +1,102 @@
 ﻿@page "/Culture"
-<h2>Culture page</h2>
+@page "/"
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+</head>
+<div class="culture">
+	<div class="heading">
+		<h2>The agbada is a flowing, wide-sleeved robe with origins in 10th-century Muslim North Africa and the Sahel region, which was later adopted and adapted by the Yoruba people of West Africa and other cultures, becoming a symbol of prestige and status. Historically, it was worn by elites, signifying wealth, and has evolved to be worn for special occasions like weddings and ceremonies by men, women, and children, incorporating modern design tweaks while remaining a culturally significant garment. </h2>
+	</div>
+	<div class="image"> <img src="images/agbada image.jpg" alt="brazillian culture image" /></div>
+
+</div>
+<div class="culture">
+	<div class="heading">
+		<h2>Brazilian attire is heavily influenced by climate, leading to casual, light clothing in warmer regions and layered outfits in cooler southern areas. In hot, humid climates, people wear breathable fabrics like cotton and linen, while regions with fluctuating temperatures or colder winters require sweaters, jackets, and long pants. The choice of wear also depends on regional style, from the vibrant, modern urban styles to the more traditional, colorful clothing of the countryside </h2>
+	</div>
+	<div class=image> <img src="images/brazil image.jpg" alt="brazillian culture image" /></div>
+
+</div>
+
+<div class="culture">
+	<div class="heading">
+		<h2>Syrian attire includes diverse styles such as the dishdasha for men and the abaya for women, with pride expressed through craftsmanship, regional symbols, and cultural identity. This is shown through intricate embroidery, with specific motifs and colors representing different villages or heritage, and by wearing ceremonial or heirloom pieces. During periods of conflict, attire can also reflect a sense of strength, identity, or even military affiliation.  </h2>
+	</div>
+	<div class=image> <img src="images/syrian .jpg" alt="brazillian culture image" /></div>
+
+</div>
+
+
+
+
+
+<style>
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+
+	html {
+		margin: 0;
+		padding: 0;
+		height: 100%;
+		width: 100%;
+	}
+
+	body {
+		margin: 0;
+		padding: 0;
+		height: 100%;
+		width: 100%;
+	}
+	.culture{ display:grid;
+		grid-template-columns: 2fr 2fr;
+		width: 100%;
+		gap: 1.063rem;
+		padding:10px;
+	}
+	.heading h2{ grid-column:1;
+		display:flex;
+		align-items:center;
+		justify-content:center;
+		width: 100%;
+		height: auto;
+		flex-shrink: 0;
+		border-radius: 10px;
+		background-color: #C6D8E8;
+		color: #000;
+		font-family: Inter;
+		font-size: 10.5px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: normal;
+		padding: 20px;
+		
+	}
+
+	
+
+
+	.image img{ grid-column:2;
+		display:flex;
+		align-items:center;
+		justify-content:center;
+		width: 100%;
+		height: auto;
+		flex-shrink: 0;
+		border-radius: 10px;
+background:no-repeat;
+	}
+
+	img{
+		height:13.668rem;
+		padding:20px;
+	
+	}
+	.heading{height:13.668rem}
+
+</style>
 @code {
 
 }
